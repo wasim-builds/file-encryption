@@ -1,4 +1,7 @@
 🔐 File Encryption & Decryption Web App
+
+[![Go CI](https://github.com/wasim-builds/file-encryption/actions/workflows/ci.yml/badge.svg)](https://github.com/wasim-builds/file-encryption/actions/workflows/ci.yml)
+
 A robust, production-ready cryptographic web application built with Go that provides secure file encryption and decryption using AES-GCM (256-bit) encryption with password-based key derivation.
 
 🌐 Live Demo
